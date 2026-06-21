@@ -1,0 +1,103 @@
+body {
+    background-color: #89dfe9; 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.login-card {
+    background-color: #FDFEFE;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    width: 350px;
+    text-align: center;
+}
+
+h2 {
+    margin:10px;
+    font-size:40px;
+    background-image:linear-gradient(to right, rgb(85, 85, 254), rgb(242, 26, 202));
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    -webkit-backdrop-clip:text ;
+}
+
+
+input[type="text"], 
+input[type="password"], 
+input[type="email"],
+select {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #D5DBDB;
+    border-radius: 20px; /* Rounded pill shape from your image */
+    background-color: #EBEDEF;
+    box-sizing: border-box; /* Ensures padding doesn't affect width */
+    outline: none;
+}
+
+select {
+    cursor: pointer;
+    color: #566573;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: #2E86C1; /* Matching your blue button */
+    color: white;
+    border: none;
+    border-radius: 20px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background-color: #21618C;
+}
+
+.footer-links {
+    margin-top: 15px;
+    font-size: 13px;
+    color: #17202A;
+}
+
+.footer-links a {
+    color: #2E86C1;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+input[type="password"]:focus,input[type="text"]:focus,input[type="email"]:focus{
+    outline:none;
+    border:2px solid rgb(85, 85, 254);
+}
+.reg_container{
+    position: absolute;
+    left:30%;
+    top:0;
+}
+.form-box{
+    width:100%;
+    text-align:center;
+    background-color: white;
+    padding:50px;
+    margin:30px;
+}
+
+
+.form-box h1{
+    margin:10px;
+    font-size:40px;
+    background-image:linear-gradient(to right, rgb(85, 85, 254), rgb(242, 26, 202));
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    -webkit-backdrop-clip:text ;
+}
